@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "peptide-sim-workflows"
+version = "0.1.0"
+description = "Sequence-driven CHARMM36m and AMBER ff19SB preparation for GROMACS"
+requires-python = ">=3.11"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.optional-dependencies]
+simulation = ["ParmEd==4.3.0", "numpy==1.26.4"]
+charmm = ["pygen-structures==0.2.2", "rdkit==2024.9.4", "numpy==1.26.4"]
+
+[project.scripts]
+peptide-sim = "peptide_sim.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

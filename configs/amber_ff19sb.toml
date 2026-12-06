@@ -1,0 +1,29 @@
+sequences = "../examples/sequences.txt"
+output_directory = "../runs/amber_ff19sb"
+forcefield = "amber_ff19sb"
+termini = "charged"
+histidine = "HIE"
+
+[solvent]
+water_model = "opc"
+box_padding_nm = 1.2
+salt_molar = 0.15
+
+[simulation]
+temperature_K = 300.0
+pressure_bar = 1.0
+timestep_fs = 2.0
+minimization_steps = 50000
+emtol = 100.0
+nvt_ps = 100.0
+npt_ps = 100.0
+production_ns = 1.0
+seed = 42
+output_interval_ps = 1.0
+
+[tools]
+gromacs = "gmx"
+tleap = "tleap"
+pygen = "pygen-structures"
+threads = 4
+command_timeout_seconds = 86400

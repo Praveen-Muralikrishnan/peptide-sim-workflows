@@ -1,0 +1,5 @@
+# Small verification set: plain, charged, histidine and proline-containing peptides
+AAA
+RK
+HEY
+GPG
